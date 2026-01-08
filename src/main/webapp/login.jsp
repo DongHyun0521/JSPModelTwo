@@ -19,7 +19,8 @@
 <body>
 	<h2>Login</h2>
 	<div class="center">
-	<form action="loginAf.jsp" method="post">
+	<form action = "./member" method="post">
+		<input type="hidden" name="param" value="loginAf">
 		<table border="1">
 			<tr>
 				<th>아이디</th>
@@ -30,7 +31,7 @@
 			</tr>
 			<tr>
 				<th>비밀번호</th>
-				<td><input type="password" id="pw" name="pw" size="20"></td><br/>
+				<td><input type="password" id="pw" name="pw" size="20" value="password"></td>
 			</tr>
 			<tr>
 				<td colspan="2" align="center">

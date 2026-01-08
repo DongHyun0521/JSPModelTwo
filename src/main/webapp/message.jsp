@@ -16,4 +16,20 @@
 			</script><%
 		}
 	}
+	
+	String loginMsg = (String)request.getAttribute("loginMsg");
+
+	if (loginMsg != null && loginMsg.equals("") == false){
+		if (loginMsg.equals("LOGIN_YES")) {
+			%><script type="text/javascript">
+			alert("- 로그인 성공 -");
+			location.href = "./bbs?param=bbsList";
+			</script><%
+		} else {
+			%><script type="text/javascript">
+			alert("- 로그인 실패 -");
+			location.href = "./member?param=login";
+			</script><%
+		}
+	}
 %>

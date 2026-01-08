@@ -63,6 +63,7 @@
 				$.ajax({
 					url: "./member?param=idcheck",
 					type: "post",
+					dataType: "json",
 					data: {"param":"idcheck", "id": $("#id").val()},
 					success: function (msg) {
 						//alert(data);
