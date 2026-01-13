@@ -1,4 +1,4 @@
-JSP를 사용하여 게시판 만들기  
+JSP를 사용하여 게시판 만들기 (Controller.java 있음)  
 
 MBC 아카데미 컴퓨터 교육센터 종로본점  
 [에스트래픽] 스마트 모빌리티 DX Academy  
